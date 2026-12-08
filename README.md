@@ -19,7 +19,6 @@ Every graph is drawn with [kineviz.gl](https://gl.kineviz.com), a GPU graph engi
 - [How the analysis works](#how-the-analysis-works)
 - [Configuration](#configuration)
 - [Development](#development)
-- [License](#license)
 
 ## What you will see
 
@@ -200,10 +199,3 @@ The animated screenshots in this README are recorded by `scripts/record-media.ts
 PORT=8810 GL_BRIDGE_PORT=8812 npm start
 PORT=8810 npx tsx scripts/record-media.ts <billing-project>
 ```
-
-## License
-
-- **Ransom Trail** is released under the [MIT License](LICENSE).
-- **gl-mcp** (`@kineviz/gl-mcp`) and **kineviz.gl**, the engine it runs in the canvas page, are Kineviz's. npm installs them; they are not part of this repository. From gl-mcp 0.13.0 they are free for noncommercial use only: any commercial use, including use by or for a business, needs a licence from Kineviz (licensing@kineviz.com). Keep the kineviz.gl mark and the Kineviz attribution the canvas shows. The `LICENSE` file in `node_modules/@kineviz/gl-mcp` has the full terms.
-- **Font Awesome Free** icons (`@fortawesome/fontawesome-free`): icons under CC BY 4.0, font under the SIL OFL 1.1.
-- **Data**: the Bitcoin ledger is public; the BigQuery copy is part of Google Cloud's public datasets. Queries run under your own account and your project's terms.
